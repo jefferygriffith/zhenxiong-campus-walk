@@ -1,0 +1,10 @@
+Dragon head fountain — T.F. Cheung (tenlog3d), Thingiverse 5355542
+https://www.thingiverse.com/thing:5355542
+https://archive.org/details/thingiverse-5355542
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adapted files/2.stl. Scaled, rotated, cut for wall mounting, shaded matte graphite and instanced at 32 jets.
+Poly Haven CC0 https://polyhaven.com/license
+grey_roof_tiles, metal_plate, marble_01, grey_plaster, granite_tile, concrete_floor_02, asphalt_02, grass_ground.
+Stone Balustrade by Vinish.dev https://vinish.dev/free-3d-models/balconies-and-railings#stone-balustrade CC BY 4.0, resized and repeated.
+Ginkgo and broadleaf trees, tevy.dev CC0 https://tevy.dev/models/ginkgo-tree https://tevy.dev/models/plane-tree
+Campus imagery supplied for private reference.
